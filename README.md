@@ -66,6 +66,7 @@ A curated list of research papers, benchmarks, tools, and resources about large 
 
 - Exploring the Synergy of Quantitative Factors and Newsflow Representations from Large Language Models for Stock Return Prediction (RAM, 2025-11). [![Paper](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/pdf/2510.15691)
 - StockMem: An Event-Reflection Memory Framework for Stock Forecasting (SUFE, 2025-12). [![Paper](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2512.02720)
+- The Flow, Not the Headline: Point-in-Time LLM Sentiment and the Cross-Section of Cryptocurrency Returns (katelabs, 2026-10). [![Paper](https://img.shields.io/badge/Paper-6A5ACD)](https://doi.org/10.2139/ssrn.7669918)
 
 ## 📄 Factor Mining
 
