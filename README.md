@@ -47,6 +47,7 @@ A curated list of research papers, benchmarks, tools, and resources about large 
 - PHANTOM: A Benchmark for Hallucination Detection in Financial Long-Context QA (Goldman Sachs, NeurIPS 2025). [![Paper](https://img.shields.io/badge/OpenReview-8B1A1A)](https://openreview.net/pdf?id=5YQAo0S3Hm)
 - AlphaForgeBench: Benchmarking End-to-End Trading Strategy Design with Large Language Models (NTU, HKUST, 2026-02). [![Paper](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/pdf/2602.18481)
 - QuantCode-Bench: A Benchmark for Evaluating the Ability of Large Language Models to Generate Executable Algorithmic Trading Strategies (Lime, 2026-04). [![Paper](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2604.15151) [![Code](https://img.shields.io/github/stars/LimexAILab/QuantCode-Bench.svg?style=social&label=Star)](https://github.com/LimexAILab/QuantCode-Bench)
+- Judge the Process Before the Profit: A Pre-Registered, Forward-Only Protocol for Evaluating LLM Trading Systems (Independent, 2026-12). [![Paper](https://img.shields.io/badge/Paper-6A5ACD)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7778498) [![Code](https://img.shields.io/github/stars/Aises-neitzen/llm-trading-forward-protocol.svg?style=social&label=Star)](https://github.com/Aises-neitzen/llm-trading-forward-protocol)
 
 ## 📈 Arenas
 
